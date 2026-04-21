@@ -1,0 +1,5 @@
+{
+  "name": "Voice Calendar Assistant",
+  "description": "Upravljajte svojim Google kalendarom pomoću glasovnih poruka. Dodajte događaje, lokacije i goste jednostavnim govorom.",
+  "requestFramePermissions": ["microphone"]
+}
